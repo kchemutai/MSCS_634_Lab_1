@@ -1,0 +1,40 @@
+# Python virtual environment
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Environment variable files
+.env
+.env.local
+
+# Ignore compiled python files
+*.py[cod]
+
+# Ignore notebook autosaves
+*.nbconvert.ipynb
